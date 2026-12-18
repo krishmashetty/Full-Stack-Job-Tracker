@@ -1,5 +1,15 @@
 # CareerTrack — Full-Stack Job Tracker Web Application
 
+## Demo Login
+
+Test the live application without signing up using the demo account below:
+
+- **Live App:** [https://job-tracker-frontend-production.up.railway.app/login](https://job-tracker-frontend-production.up.railway.app/login)
+- **Email:** `demo@careertrack.app`
+- **Password:** `DemoUser@2026`
+
+---
+
 CareerTrack is a modern, responsive MERN-stack SaaS web application that helps job seekers organize and track their job applications, interview stages, offers, and notes in one secure dashboard.
 
 ---
